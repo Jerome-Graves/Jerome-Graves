@@ -1,6 +1,5 @@
 {
   "owner": "Jerome-Graves",
-
   "//": [
     "Featured work, rendered into README.md by tools/refresh-readme.mjs.",
     "Edit this file, not the README: the block between the FEATURED markers is",
@@ -15,7 +14,6 @@
     "",
     "Language and star count are fetched live, so nothing here goes stale."
   ],
-
   "groups": [
     {
       "heading": "Ultrasonic instruments",
@@ -59,12 +57,6 @@
           "repo": "meowtion",
           "name": "Meowtion",
           "blurb": "Smart cat collar that spots illness early by watching habits. On-device AI over a confidence-gated cascade, nRF52840 collar on Zephyr, ESP32-S3 base station, cloud training and a live dashboard."
-        },
-        {
-          "owner": "BugBotLab",
-          "repo": "bugbot-hardware",
-          "name": "BugBot",
-          "blurb": "Small holonomic robot for teaching robotics and computer science, and the company I founded around it. ESP32-P4 vision, motor and odometry boards in KiCad, C firmware under a Python API shared with the simulator, and 400 free lessons from GCSE to university. <a href=\"https://www.bugbotlab.com/learn/\">Try the lessons.</a>"
         }
       ]
     },

@@ -58,7 +58,7 @@ Ultrasonic imaging and inversion &middot; Machine vision instruments &middot; Ro
 
 | Project | What it is | Language | Stars |
 |:--|:--|:--|--:|
-| **<a href="https://github.com/Jerome-Graves/yertle">Yertle</a>** | 3D-printed quadruped robot for locomotion research, on ROS. | `Python` | <a href="https://github.com/Jerome-Graves/yertle/stargazers">&#9733;&nbsp;184</a> |
+| **<a href="https://github.com/Jerome-Graves/yertle">Yertle</a>** | 3D-printed quadruped robot for locomotion research, on ROS. | `Python` | <a href="https://github.com/Jerome-Graves/yertle/stargazers">&#9733;&nbsp;185</a> |
 | **<a href="https://github.com/Jerome-Graves/meowtion">Meowtion</a>** | Smart cat collar that spots illness early by watching habits. On-device AI over a confidence-gated cascade, nRF52840 collar on Zephyr, ESP32-S3 base station, cloud training and a live dashboard. <a href="https://meowtion.streamlit.app">Try it here.</a> | `C` | <a href="https://github.com/Jerome-Graves/meowtion/stargazers">&#9733;&nbsp;29</a> |
 
 <h3>Tools and writing</h3>
